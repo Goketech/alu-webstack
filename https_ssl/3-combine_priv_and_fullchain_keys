@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+sudo cat /etc/letsencrypt/live/modupeakanni.tech/fullchain.pem \
+    /etc/letsencrypt/live/modupeakanni.tech/privkey.pem \
+    | sudo tee /etc/ssl_cert/modupeakanni.tech/modupeakanni.tech.pem
